@@ -5,7 +5,6 @@ Interactive Streamlit business dashboard backed by synthetic sales data.
 ## Quick start
 
 ```bash
-cd "Cursor demo"
 pip install -r requirements.txt
 python generate_data.py    # creates sales_data.csv (200 rows)
 streamlit run app.py
